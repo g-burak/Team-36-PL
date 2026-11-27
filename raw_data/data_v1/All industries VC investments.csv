@@ -1,0 +1,91 @@
+Country,Country_label,INDUSTRY,STAGE,Sum_of_deals,Year
+USA,United States,-- All industries --,VC,6755.059947,2012
+USA,United States,-- All industries --,VC,8880.2844415,2013
+USA,United States,-- All industries --,VC,21881.445137,2014
+USA,United States,-- All industries --,VC,29411.788188,2015
+USA,United States,-- All industries --,VC,21164.456259,2016
+USA,United States,-- All industries --,VC,33747.7492185,2017
+USA,United States,-- All industries --,VC,49989.609296,2018
+USA,United States,-- All industries --,VC,56229.097258,2019
+USA,United States,-- All industries --,VC,70475.7473855,2020
+USA,United States,-- All industries --,VC,150124.864202,2021
+USA,United States,-- All industries --,VC,86777.321385,2022
+USA,United States,-- All industries --,VC,74700.173244,2023
+USA,United States,-- All industries --,VC,108594.8717145,2024
+USA,United States,-- All industries --,VC,206526.8440455,2025
+USA,United States,-- All industries --,VC,457073.350827,2026
+GBR,United Kingdom,-- All industries --,VC,255.187929,2012
+GBR,United Kingdom,-- All industries --,VC,261.284336,2013
+GBR,United Kingdom,-- All industries --,VC,333.620765,2014
+GBR,United Kingdom,-- All industries --,VC,903.903456,2015
+GBR,United Kingdom,-- All industries --,VC,981.903283,2016
+GBR,United Kingdom,-- All industries --,VC,2626.458134,2017
+GBR,United Kingdom,-- All industries --,VC,2434.415469,2018
+GBR,United Kingdom,-- All industries --,VC,4935.72872,2019
+GBR,United Kingdom,-- All industries --,VC,3586.75365,2020
+GBR,United Kingdom,-- All industries --,VC,10533.8527595,2021
+GBR,United Kingdom,-- All industries --,VC,8883.7633525,2022
+GBR,United Kingdom,-- All industries --,VC,4201.917871,2023
+GBR,United Kingdom,-- All industries --,VC,5780.170855,2024
+GBR,United Kingdom,-- All industries --,VC,14867.9719245,2025
+GBR,United Kingdom,-- All industries --,VC,28829.0118525,2026
+DEU,Germany,-- All industries --,VC,98.603185,2012
+DEU,Germany,-- All industries --,VC,167.049007,2013
+DEU,Germany,-- All industries --,VC,760.75971,2014
+DEU,Germany,-- All industries --,VC,732.677557,2015
+DEU,Germany,-- All industries --,VC,395.209968,2016
+DEU,Germany,-- All industries --,VC,1084.359281,2017
+DEU,Germany,-- All industries --,VC,1164.482029,2018
+DEU,Germany,-- All industries --,VC,2210.714587,2019
+DEU,Germany,-- All industries --,VC,1867.158361,2020
+DEU,Germany,-- All industries --,VC,6505.8499125,2021
+DEU,Germany,-- All industries --,VC,5231.2874,2022
+DEU,Germany,-- All industries --,VC,3691.633294,2023
+DEU,Germany,-- All industries --,VC,4321.159857,2024
+DEU,Germany,-- All industries --,VC,4591.518754,2025
+DEU,Germany,-- All industries --,VC,9036.823238,2026
+FRA,France,-- All industries --,VC,113.79041050000001,2012
+FRA,France,-- All industries --,VC,102.23593149999999,2013
+FRA,France,-- All industries --,VC,104.478193,2014
+FRA,France,-- All industries --,VC,234.595023,2015
+FRA,France,-- All industries --,VC,238.659859,2016
+FRA,France,-- All industries --,VC,484.9502535,2017
+FRA,France,-- All industries --,VC,738.296365,2018
+FRA,France,-- All industries --,VC,1028.385608,2019
+FRA,France,-- All industries --,VC,1328.724933,2020
+FRA,France,-- All industries --,VC,3188.68586,2021
+FRA,France,-- All industries --,VC,3303.8092895,2022
+FRA,France,-- All industries --,VC,2375.380398,2023
+FRA,France,-- All industries --,VC,1939.9234975,2024
+FRA,France,-- All industries --,VC,4054.3446415,2025
+FRA,France,-- All industries --,VC,7522.672886,2026
+KOR,Korea,-- All industries --,VC,98.29413400000001,2012
+KOR,Korea,-- All industries --,VC,18.4381795,2013
+KOR,Korea,-- All industries --,VC,111.03990150000001,2014
+KOR,Korea,-- All industries --,VC,135.469865,2015
+KOR,Korea,-- All industries --,VC,193.954723,2016
+KOR,Korea,-- All industries --,VC,759.1161735000001,2017
+KOR,Korea,-- All industries --,VC,1113.701519,2018
+KOR,Korea,-- All industries --,VC,1050.300341,2019
+KOR,Korea,-- All industries --,VC,1234.873554,2020
+KOR,Korea,-- All industries --,VC,4789.159903,2021
+KOR,Korea,-- All industries --,VC,4213.342382,2022
+KOR,Korea,-- All industries --,VC,2490.912829,2023
+KOR,Korea,-- All industries --,VC,2885.841086,2024
+KOR,Korea,-- All industries --,VC,2189.391991,2025
+KOR,Korea,-- All industries --,VC,3872.9015999999997,2026
+JPN,Japan,-- All industries --,VC,20.8906855,2012
+JPN,Japan,-- All industries --,VC,83.893225,2013
+JPN,Japan,-- All industries --,VC,151.2425645,2014
+JPN,Japan,-- All industries --,VC,248.30598849999998,2015
+JPN,Japan,-- All industries --,VC,358.7359795,2016
+JPN,Japan,-- All industries --,VC,677.241685,2017
+JPN,Japan,-- All industries --,VC,1405.612596,2018
+JPN,Japan,-- All industries --,VC,1480.8002095,2019
+JPN,Japan,-- All industries --,VC,1530.370077,2020
+JPN,Japan,-- All industries --,VC,2027.6362765,2021
+JPN,Japan,-- All industries --,VC,2323.938134,2022
+JPN,Japan,-- All industries --,VC,1976.416151,2023
+JPN,Japan,-- All industries --,VC,1838.9819615,2024
+JPN,Japan,-- All industries --,VC,1824.607985,2025
+JPN,Japan,-- All industries --,VC,1372.828825,2026
